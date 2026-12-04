@@ -78,6 +78,8 @@
    <p>Multi purpose tool for Facebook, Instagram, TikTok & Twitter.</p>
   <li><a href="https://exportcomments.com/">Export Comments</a></li>
    <p>Easily exports all comments from your social media posts to Excel file.</p>
+  <li><a href="https://groundsocial.dev">Groundsocial</a></li>
+   <p>API and MCP server for public posts, comments, profiles and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ other platforms.</p>
   <li><a href="https://www.huntintel.io/">HuntIntel</a></li>
    <p>Find social media posts surrounding a location</p>
   <li><a href="https://github.com/socai-io/jev-social">Jev Social</a></li>
