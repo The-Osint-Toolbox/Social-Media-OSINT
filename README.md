@@ -218,6 +218,7 @@
   <li><a href="https://imginn.com/">Imginn</a></li>Download instagram photos, videos and stories highlights.
   <li><a href="https://inflact.com/downloader/instagram/photo/">Inflact</a></li>Use Photo Downloader for Instagram to save Instagram photos and videos.
   <li><a href="https://instaclip.app/">InstaClip</a></li>Instagram video downloader.
+  <li><a href="https://apiwren.com/instagram-reels-api">Instagram Reels Downloader API</a></li>REST API that returns an MP4 link with audio, the thumbnail, caption, author and posting time for a public Instagram reel or video post. Free plan of 1,000 requests a month; paid plans above that.
   <li><a href="https://github.com/instaloader/instaloader">Instaloader</a></li>Download pictures (or videos) along with their captions.
   <li><a href="https://github.com/althonos/InstaLooter">Instalooter</a></li>API-less Instagram pictures and videos downloader.
   <li><a href="https://instanavigation.com/">Instanavigation</a></li>View Instagram anonymously.
