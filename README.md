@@ -409,6 +409,7 @@ Please bear in mind that changes to X, especially involving their API (March 202
  <li><a href="https://osintcombine.com/social-geo-lens">Osint Conbine</a></li>This tool is designed to provide a map based interface for geo searching on social media platform.
  <li><a href="https://peekvault.com/">PeekVault</a></li>Search public X/Twitter captures from the Internet Archive CDX index, preview archived snapshots, and export results.
  <li><a href="https://realtoptweeps.com/rankings/">Real Top Tweeps</a></li>Rankings of active Twitter accounts per language.
+ <li><a href="https://seedeleted.com/">SeeDeleted</a></li>Check archived and deleted public X/Twitter posts via Wayback Machine snapshots and archived Nitter/xcancel mirrors. Free year-by-year count and preview with no login; paid full export.
  <li><a href="http://spoonbill.io/">Spoonbill</a></li>Spoonbill lets you see profile changes from the people you follow on Twitter or other social networks.
  <li><a href="https://www.sotwe.com/">Sotwe</a></li>Twitter Web Viewer. Tracks Twitter trends, finds the most popular Twitter users, hashtags and places.
  <li><a href="https://tinfoleak.com/">Tinfoleak</a></li>Search for Twitter users leaks.
