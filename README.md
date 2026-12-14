@@ -102,6 +102,8 @@
    <p>Curated lists of the top online social nedia communities to join.</p>
   <li><a href="https://waybien.com/en">Waybien</a></li> 
    <p>WhatsApp Group Search - Find Facebook, Discord & Telegram Channels</p>
+  <li><a href="https://github.com/everyinfra/xiaohongshu-downloader">Xiaohongshu Downloader</a></li>
+   <p>Command-line tool that saves public Xiaohongshu (RedNote) notes and exports search results and comments to CSV. Open source, uses a paid API with a free trial.</p>
 </ul>
 </div>
 <table>
