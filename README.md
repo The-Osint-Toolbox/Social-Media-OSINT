@@ -139,6 +139,7 @@
   <li><a href="https://www.graphtracks.com/">Graphtracks</a></li>
   <li><a href="https://hoaxy.osome.iu.edu/">Hoaxy</a></li>
   <li><a href="https://internect.info/">Internect Info</a></li>
+  <li><a href="https://scrapingrabbit.com/free-tools/bluesky-profile-viewer">ScrapingRabbit Bluesky Viewer</a></li>Bio, follower counts, join date and the latest 50 posts of a Bluesky profile, with CSV download. No account needed.
   <li><a href="https://skylens.redflag.ps/">Skylens</a></li>
   <li><a href="https://lurkapi.com/free-tools/bluesky-viewer">LurkAPI Bluesky Viewer</a></li>
   <li><A href="https://wolfgang.raios.xyz/">Wolfgang</A></li>
@@ -236,6 +237,7 @@
   <li><a href="https://picuki.com/"> Picuki</a></li>Instgram Editor & Viewer.
   <li><a href="https://github.com/obitouka/privateMediaViewer/">Private Media Viewer</a></li>Views Instagram private/public accounts collaborated media without login.
   <li><a href="https://github.com/obitouka/InstagramPrivSniffer">Priv Sniffer</a></li>Tool to view private Instagram accounts.
+  <li><a href="https://scrapingrabbit.com/free-tools/instagram-profile-viewer">ScrapingRabbit</a></li>Followers, following, bio, bio links and verified status of a public Instagram profile, without logging in. No account needed.
   <li><a href="https://www.storysaver.net/">Story Saver</a></li>Download Instagram stories, highlights and videos.
   <li><a href="https://storiesdownload.com/">Stories Download</a></li>Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched.
 <li><a href="https://huggingface.co/spaces/SocialSleuth/Instagram-story-viewer">SocialSleuth Instagram Story Viewer Space</a></li>Hugging Face-hosted entry page for anonymous viewing and downloading of public Instagram Stories; opens the SocialSleuth web service, with three free daily username lookups.
@@ -361,6 +363,7 @@ current location and view Snaps from nearby-Snapchat users or users.
   <li><a href="https://lurkapi.com/free-tools/tiktok-comment-viewer">LurkAPI</a></li>Read a TikTok video's comments and replies and export them to CSV. Its <a href="https://lurkapi.com/free-tools/tiktok-transcript">transcript tool</a> gets every word said in a video, with timestamps.
   <li><a href="https://www.osintcombine.com/tiktok-quick-search">OSINT Combine</a></li>This tool is designed to provide a quick method to search usernames and hashtags on TikTok via a browser.
   <li><a href="https://github.com/dfreelon/pyktok?">Pyktok</a></li>A simple module to collect video, text, and metadata from Tiktok.
+  <li><a href="https://scrapingrabbit.com/free-tools/tiktok-profile-viewer">ScrapingRabbit</a></li>Followers, following, total likes, video count and bio of a public TikTok profile, without logging in. No account needed.
   <li><a href="https://snaptik.app/">SnapTik</a></li>TikTok video downloader without the watermark.
   <li><a href="https://github.com/sinwindie/OSINT/tree/master/TikTok">Sinwindle</a></li>Sinwindle's gitHub TikTok tools. 
   <li><a href="https://tiker.cc/en">Tiker</a></li>Download any TikTok user's video anonymously, without registration and watermark.
