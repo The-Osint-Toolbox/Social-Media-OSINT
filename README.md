@@ -139,7 +139,7 @@
   <li><a href="https://www.graphtracks.com/">Graphtracks</a></li>
   <li><a href="https://hoaxy.osome.iu.edu/">Hoaxy</a></li>
   <li><a href="https://internect.info/">Internect Info</a></li>
-  <li><a href="https://scrapingrabbit.com/free-tools/bluesky-profile-viewer">ScrapingRabbit Bluesky Viewer</a></li>Bio, follower counts, join date and the latest 50 posts of a Bluesky profile, with CSV download. No account needed.
+  <li><a href="https://scrapingrabbit.com/free-tools/bluesky-profile-viewer">ScrapingRabbit Bluesky Viewer</a></li>
   <li><a href="https://skylens.redflag.ps/">Skylens</a></li>
   <li><a href="https://lurkapi.com/free-tools/bluesky-viewer">LurkAPI Bluesky Viewer</a></li>
   <li><A href="https://wolfgang.raios.xyz/">Wolfgang</A></li>
