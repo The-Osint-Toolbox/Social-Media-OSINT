@@ -240,6 +240,7 @@
   <li><a href="https://scrapingrabbit.com/free-tools/instagram-profile-viewer">ScrapingRabbit</a></li>Followers, following, bio, bio links and verified status of a public Instagram profile, without logging in. No account needed.
   <li><a href="https://www.storysaver.net/">Story Saver</a></li>Download Instagram stories, highlights and videos.
   <li><a href="https://storiesdownload.com/">Stories Download</a></li>Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched.
+  <li><a href="https://storiesowl.com/en/instagram-stories">StoriesOwl</a></li>View current stories and highlights of public Instagram accounts by username, without logging in.
 <li><a href="https://huggingface.co/spaces/SocialSleuth/Instagram-story-viewer">SocialSleuth Instagram Story Viewer Space</a></li>Hugging Face-hosted entry page for anonymous viewing and downloading of public Instagram Stories; opens the SocialSleuth web service, with three free daily username lookups.
   <li><a href="https://toolzu.com/search-instagram-profiles/">Toolzu</a></li>Explore Instagram with an advanced Instagram profile search for free.
   <li><a href="https://github.com/megadose/toutatis">Toutatis</a></li>Extract information from instagrams accounts such as e-mails & phone numbers.
@@ -366,6 +367,7 @@ current location and view Snaps from nearby-Snapchat users or users.
   <li><a href="https://github.com/dfreelon/pyktok?">Pyktok</a></li>A simple module to collect video, text, and metadata from Tiktok.
   <li><a href="https://scrapingrabbit.com/free-tools/tiktok-profile-viewer">ScrapingRabbit</a></li>Followers, following, total likes, video count and bio of a public TikTok profile, without logging in. No account needed.
   <li><a href="https://snaptik.app/">SnapTik</a></li>TikTok video downloader without the watermark.
+  <li><a href="https://storiesowl.com/en/tiktok-stories">StoriesOwl</a></li>View current stories of public TikTok accounts by username, without logging in.
   <li><a href="https://github.com/sinwindie/OSINT/tree/master/TikTok">Sinwindle</a></li>Sinwindle's gitHub TikTok tools. 
   <li><a href="https://tiker.cc/en">Tiker</a></li>Download any TikTok user's video anonymously, without registration and watermark.
   <li><a href="https://github.com/estebanpdl/tik-spyder?tab=readme-ov-file">Tik-Spyder</a></li>A Python command-line tool designed to collect TikTok data.
