@@ -310,6 +310,7 @@
    <li><a href="https://lurkapi.com/free-tools/reddit-scraper">LurkAPI</a></li>Download a public subreddit's hot, new or top posts, with their titles, text and scores, as CSV.
    <li><a href="https://reddit-user-analyser.netlify.app/">Netlify</a></li>Analyse a Reddit user.
    <li><a href="https://redditcommentsearch.com/">Reddit Comment Search</a></li>Search through comments of a particular Reddit user.
+  <li><a href="https://kieapi.com/tools/reddit-scraper">SpideyData</a></li>Free Reddit scraper hub for public data: list a subreddit's posts, export comments to CSV, or search Reddit posts. No login required.
   </ul>
 </div>
 <table>
