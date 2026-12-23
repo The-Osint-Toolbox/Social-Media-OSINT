@@ -76,7 +76,7 @@
     <p>Add Me Contacts is an online directory of user contacts.</p>
   <li><a href="https://commentpicker.com/">Comment Picker</a></li>
    <p>Multi purpose tool for Facebook, Instagram, TikTok & Twitter.</p>
-  <li><a href="https://dataxapi.com">DataXAPI</a>a></li>li>
+  <li><a href="https://dataxapi.com">DataXAPI</a></li>
    <p>Need public TikTok, Douyin, Xiaohongshu, WeChat, YouTube, X or Reddit data as JSON? Query posts, comments, profiles and ad libraries via REST or MCP.</p>
   <li><a href="https://exportcomments.com/">Export Comments</a></li>
    <p>Easily exports all comments from your social media posts to Excel file.</p>
