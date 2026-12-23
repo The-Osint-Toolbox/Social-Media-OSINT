@@ -276,8 +276,8 @@
   <li><a href="https://inteltechniques.com/tools/Linkedin.html">Inteltechniques</a></li>LinkedIn Search Tool.
   <li><a href="https://github.com/Lucksi/LinkdTime">LinkdTime</a></li>A LinkedIn Activity date Finder.
   <li><a href="https://lurkapi.com/free-tools/linkedin-profile-viewer">LurkAPI</a></li>LinkedIn Profile Viewer: a public profile's headline, experience, education and posts, without logging in or showing up in their profile views.
+  <li><a href="https://peoplesearch.im/tools/linkedin-profile-lookup">PeopleSearch.im</a></li>LinkedIn Profile Lookup: the name, title, company and location behind a profile URL, without an account.
   <li><a href="https://app.podify.io/linkedin-video-downloader">Podify</a></li>Video Downloader.
-  <li><a href="https://nubela.co/proxycurl/demo/linkedin-profile-viewer">Proxycurl</a></li>Free LinkedIn Profile Viewer Tool.
   <li><a href="https://recruitmentgeek.com/tools/linkedin/?sthash.Ls1u5yzO.mjjo#gsc.tab=0">Recruitment Geek</a></li>LinkedIn Xray Search.
   <li><a href="https://videodownloader.taplio.com/">Taplio</a></li>Video Downloader.
 </ul>
