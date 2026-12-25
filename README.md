@@ -90,6 +90,8 @@
    <p>Top Social Networks Search Results Dashboard.</p>
   <li><a href="https://github.com/MobileFirstLLC/social-media-hacker-list">Mobile First</a></li>
    <p>Alternative / advanced tools for enhancing social media experiences.</p> 
+  <li><a href="https://nosubapp.com/">NoSub</a></li>
+   <p>Free no-signup browser player for available Twitch and Kick VODs and clips with synced replay chat, plus a VOD availability checker and HLS M3U8 manifest inspector.</p>
   <li><a href="https://openmeasures.io/">Open Measures</a></li>
    <p>Analyze hate and disinformation online.</p>
   <li><a href="https://recruitin.net/">Recruit'em</a></li> 
