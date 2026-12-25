@@ -74,6 +74,8 @@
 <ul>
   <li><a href="https://add-me-contacts.com/">Add-Me</a></li>
     <p>Add Me Contacts is an online directory of user contacts.</p>
+  <li><a href="https://silklinedata.com/hot-search">China Hot List Archive</a></li>
+   <p>What trended on Weibo, Douyin, Zhihu, Bilibili and Kuaishou each day, in English, with best rank from 14 December 2026 and hours on the list from 19 December (Weibo from 15 December).</p>
   <li><a href="https://commentpicker.com/">Comment Picker</a></li>
    <p>Multi purpose tool for Facebook, Instagram, TikTok & Twitter.</p>
   <li><a href="https://exportcomments.com/">Export Comments</a></li>
