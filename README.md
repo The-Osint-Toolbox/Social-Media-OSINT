@@ -102,6 +102,8 @@
    <p>Navigate the Ever-Changing World of Social with the Social Media Map</p>
   <li><a href="https://thehiveindex.com/">The Hive Index</a></li>
    <p>Curated lists of the top online social nedia communities to join.</p>
+  <li><a href="https://transcriptfetch.com">TranscriptFetch</a></li>
+   <p>API and MCP server for transcripts of YouTube, TikTok and Instagram videos with timestamps, plus video search. Uses captions when there are any and transcribes the audio when there are none. Needs an account; 50 free credits at sign-up.</p>
   <li><a href="https://waybien.com/en">Waybien</a></li> 
    <p>WhatsApp Group Search - Find Facebook, Discord & Telegram Channels</p>
 </ul>
