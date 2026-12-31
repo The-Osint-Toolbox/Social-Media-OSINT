@@ -244,6 +244,7 @@
   <li><a href="https://www.storysaver.net/">Story Saver</a></li>Download Instagram stories, highlights and videos.
   <li><a href="https://storiesdownload.com/">Stories Download</a></li>Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched.
 <li><a href="https://huggingface.co/spaces/SocialSleuth/Instagram-story-viewer">SocialSleuth Instagram Story Viewer Space</a></li>Hugging Face-hosted entry page for anonymous viewing and downloading of public Instagram Stories; opens the SocialSleuth web service, with three free daily username lookups.
+  <li><a href="https://storylurk.com/instagram-post-viewer/">StoryLurk Post Viewer</a></li>View photos, videos and carousel slides from public Instagram accounts by username.
   <li><a href="https://toolzu.com/search-instagram-profiles/">Toolzu</a></li>Explore Instagram with an advanced Instagram profile search for free.
   <li><a href="https://github.com/megadose/toutatis">Toutatis</a></li>Extract information from instagrams accounts such as e-mails & phone numbers.
   <li><a href="https://github.com/amanverasia/Unseen?utm_source=substack&utm_medium=email">Unseen</a></li>To perform OSINT on an instagram profile.
